@@ -1,0 +1,62 @@
+﻿@page
+@model ContactModel
+@{
+    ViewData["Title"] = "تواصل معي - روابط مباشرة";
+}
+
+<div class="contact-page py-5">
+    <div class="container mt-5 pt-5 text-center">
+        <div class="header-section mb-5">
+            <h6 class="text-accent text-uppercase fw-bold mb-3" style="letter-spacing: 4px;">Get In Touch</h6>
+            <h1 class="display-3 fw-black mb-4 text-white">لنبدأ محادثة <span class="text-accent">هادفة</span></h1>
+            <p class="text-secondary mx-auto" style="max-width: 600px;">
+                سواء كنت تبحث عن شراكة استراتيجية أو مجرد نصيحة في تطوير الأعمال، يمكنك الوصول إليّ مباشرة عبر المنصات التالية.
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center mt-4">
+
+            <div class="col-6 col-md-3">
+                <a href="https://wa.me/yournumber" target="_blank" class="contact-link-card">
+                    <div class="icon-circle mb-3"><i class="bi bi-whatsapp"></i></div>
+                    <h5>واتساب</h5>
+                    <p class="small text-muted">رد سريع</p>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-link-card">
+                    <div class="icon-circle mb-3"><i class="bi bi-linkedin"></i></div>
+                    <h5>لينكد إن</h5>
+                    <p class="small text-muted">الملف المهني</p>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <a href="mailto:contact@yassine.dev" class="contact-link-card">
+                    <div class="icon-circle mb-3"><i class="bi bi-envelope-paper"></i></div>
+                    <h5>البريد</h5>
+                    <p class="small text-muted">للمراسلات الرسمية</p>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <a href="#" target="_blank" class="contact-link-card">
+                    <div class="icon-circle mb-3"><i class="bi bi-telegram"></i></div>
+                    <h5>تيليجرام</h5>
+                    <p class="small text-muted">تواصل مباشر</p>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="mt-5 pt-4">
+            <div class="meeting-cta p-4 d-inline-block shadow-lg" style="border: 1px dashed var(--accent-color); background: rgba(243, 109, 33, 0.02);">
+                <p class="mb-0 text-secondary">
+                    هل تفضل مكالمة فيديو؟
+                    <a href="#" class="text-accent fw-bold text-decoration-none ms-2">احجز موعداً عبر Calendly <i class="bi bi-arrow-right"></i></a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

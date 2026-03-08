@@ -1,0 +1,38 @@
+﻿@page
+@model BlogModel
+@{
+    ViewData["Title"] = "المدونة - رؤى في تطوير الأعمال";
+}
+
+<div class="blog-container py-5">
+    <div class="container mt-5">
+        <div class="row mb-5" style="padding-top: 50px;">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-black">المدونة <span class="text-accent">/</span> Insights</h1>
+                <p class="text-secondary mt-3">مقالات وأفكار حول نمو الشركات، الاستراتيجيات الحديثة، ومستقبل السوق.</p>
+            </div>
+        </div>
+
+        <div class="row g-5">
+            @foreach (var post in Model.Posts)
+            {
+                <div class="col-md-4">
+                    <article class="blog-post-card">
+                        <div class="blog-img-container mb-3">
+                            <img src="@post.ImageUrl" class="img-fluid" alt="@post.Title">
+                            <span class="blog-tag">@post.Tag</span>
+                        </div>
+                        <div class="blog-content">
+                            <p class="text-accent small fw-bold mb-2">@post.Date</p>
+                            <h3 class="h4 fw-bold mb-3">
+                                <a href="#" class="text-decoration-none text-white hover-orange">@post.Title</a>
+                            </h3>
+                            <p class="text-secondary small">@post.Excerpt</p>
+                            <a href="#" class="read-more-link">اقرأ المزيد <i class="bi bi-arrow-left ms-1"></i></a>
+                        </div>
+                    </article>
+                </div>
+            }
+        </div>
+    </div>
+</div>

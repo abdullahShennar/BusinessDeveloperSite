@@ -1,0 +1,33 @@
+﻿@page
+@model PortfolioModel
+@{
+    ViewData["Title"] = "Portfolio - المشاريع";
+}
+
+<div class="portfolio-page py-5">
+    <div class="container mt-5">
+        <div class="text-center mb-5" style="padding-top: 50px;">
+            <h6 class="text-accent fw-bold text-uppercase" style="letter-spacing: 2px;">Case Studies</h6>
+            <h1 class="display-5 fw-black">مشاريع تركت <span class="text-accent">أثراً</span></h1>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var project in Model.Projects)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="@project.ImageUrl" class="img-fluid" alt="@project.Title" style="filter: grayscale(100%); transition: 0.5s;">
+                            <div class="portfolio-overlay">
+                                <span class="badge bg-orange mb-2">@project.Category</span>
+                                <h4 class="text-white">@project.Title</h4>
+                                <p class="small text-light">@project.Description</p>
+                                <a href="#" class="btn btn-sm btn-outline-light rounded-0">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

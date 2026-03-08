@@ -1,0 +1,69 @@
+﻿@page
+@model ServicesModel
+@{
+    ViewData["Title"] = "خدماتنا - استراتيجيات النمو";
+}
+
+<div class="services-page-wrapper py-5">
+    <div class="container mt-5">
+        <div class="row mb-5" style="padding-top: 60px;">
+            <div class="col-lg-8">
+                <h6 class="text-accent text-uppercase fw-bold mb-3" style="letter-spacing: 3px;">What I Offer</h6>
+                <h1 class="display-4 fw-black mb-4">خدمات متخصصة في <br /><span class="text-accent">تطوير ونمو الأعمال</span></h1>
+                <p class="text-secondary fs-5" style="max-width: 650px;">
+                    نقدم رؤية استراتيجية متكاملة تساعد الشركات على التحول من مجرد البقاء في السوق إلى القيادة والنمو المستدام.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="service-detail-card">
+                    <div class="service-icon-box">
+                        <i class="bi bi-diagram-3"></i>
+                    </div>
+                    <h3 class="h4 fw-bold">التخطيط الاستراتيجي</h3>
+                    <p class="text-secondary">بناء خارطة طريق واضحة المعالم للأعمال، تشمل تحديد الأهداف طويلة المدى وتحليل الفجوات التنظيمية.</p>
+                    <ul class="service-features text-secondary p-0">
+                        <li><i class="bi bi-check2 text-accent"></i> تحليل SWOT المتقدم</li>
+                        <li><i class="bi bi-check2 text-accent"></i> صياغة الرؤية والمهمة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-detail-card">
+                    <div class="service-icon-box">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <h3 class="h4 fw-bold">تحليل وبحث الأسواق</h3>
+                    <p class="text-secondary">دراسة عميقة للمنافسين واتجاهات السوق لتحديد الفرص غير المستغلة وتقليل المخاطر الاستثمارية.</p>
+                    <ul class="service-features text-secondary p-0">
+                        <li><i class="bi bi-check2 text-accent"></i> دراسة سلوك المستهلك</li>
+                        <li><i class="bi bi-check2 text-accent"></i> تحليل الحصة السوقية</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-detail-card">
+                    <div class="service-icon-box">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="h4 fw-bold">إدارة الشراكات والتحالفات</h3>
+                    <p class="text-secondary">بناء جسور التواصل مع الشركاء الاستراتيجيين لتعزيز الموارد وفتح قنوات بيع وتوزيع جديدة.</p>
+                    <ul class="service-features text-secondary p-0">
+                        <li><i class="bi bi-check2 text-accent"></i> التفاوض على العقود</li>
+                        <li><i class="bi bi-check2 text-accent"></i> إدارة العلاقات (CRM)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-box mt-5 p-5 text-center shadow-lg" style="background: linear-gradient(145deg, #141414, #0a0a0a); border: 1px solid var(--border-color);">
+            <h2 class="fw-bold mb-3">هل لديك مشروع طموح؟</h2>
+            <p class="text-secondary mb-4">دعنا نناقش كيف يمكن لاستراتيجياتنا أن تنقل عملك إلى المستوى التالي.</p>
+            <a asp-page="/Contact" class="btn btn-talk px-5 py-3">ابدأ الاستشارة الآن</a>
+        </div>
+    </div>
+</div>

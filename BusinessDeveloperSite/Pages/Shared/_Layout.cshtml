@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Business Developer</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="bg-dark-custom text-white">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav py-3">
+            <div class="container">
+                <a class="navbar-brand fw-black fs-4" asp-page="/Index">
+                    <span class="text-accent">Y</span>assine.Dev
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-lg-inline-flex justify-content-center">
+                    <ul class="navbar-nav gap-lg-4">
+                        <li class="nav-item">
+                            <a class="nav-link active" asp-page="/Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-page="/Services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-page="/Portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-page="/Blog">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="d-none d-lg-block">
+                    <a asp-page="/Contact" class="btn btn-talk px-4">Let's Talk</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="footer-custom py-5 mt-5">
+        <div class="container text-center">
+            <div class="footer-line mb-4"></div>
+            <p class="text-muted small">&copy; 2026 - All Rights Reserved. Created With Passion By Algora</p>
+            <div class="social-links d-flex justify-content-center gap-3 mt-3">
+                <a href="#" class="text-muted"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="text-muted"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="text-muted"><i class="bi bi-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
